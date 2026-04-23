@@ -1,0 +1,88 @@
+body {
+  padding: 80px;
+}
+
+.bar {
+  height: 100px;
+  width: 100%;
+  background-color: darkcyan;
+}
+
+.logo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+
+}
+
+#taskinput {
+  color: #000;
+  width: 550px;
+  height: 40px;
+  font-size: 20px;
+  border-style: none;
+  margin-top: 25px;
+  border-radius: 10px;
+}
+
+.add {
+  background-color: aqua;
+  width: 250px;
+  height: 40px;
+  font-size: 20px;
+  border-style: none;
+  margin-top: 25px;
+  text-align: center;
+  border-radius: 10px;
+}
+
+#tasks {
+  background-color: black;
+  height: 50px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-top: 10px;
+
+
+
+}
+
+.ad {
+  width: 320px;
+  height: 40px;
+  text-align: center;
+  border-radius: 10px;
+  color: black;
+  font-size: 20px;
+  justify-content: space-around;
+}
+
+.active {
+  background-color: darkcyan;
+  color: white;
+}
+
+#main {
+  color: white;
+}
+
+#tasklist li {
+  list-style: none;
+  border: 2px solid white;
+  padding: 12px;
+  margin-top: 10px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+
+
+}
+.edit-input{
+  width: 90%;
+  padding: 5px;
+  font-size: 16px;
+}

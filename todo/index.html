@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>MYTODO</title>
+</head>
+<body style="background-color: rgb(1, 1, 18);">
+    <header>
+        <div class="bar">
+           <div class="logo">
+             <h1 style="color: antiquewhite;">My Todo</h1>
+             <h2 id="date" style="color: antiquewhite;"></h2>
+            </div>
+             
+        </div>
+    </header>
+    
+    <div>
+        
+       <input type="text" placeholder="Add a new task" id="taskinput" class="">
+       <button class="add">Add task</button>
+       
+        
+    </div>
+    <div id="tasks">
+        <button id="all" class="ad">All</button>
+        <button id="pending" class="ad">Pending</button>
+        <button id = "completed" class="ad">Completed</button>
+    </div>
+    <div id="main">
+        <h1 style="color: white;">Task List</h1>
+        <ul id="tasklist"></ul>
+        
+       
+    </div>
+    
+    
+  <script src="script.js"></script>
+</body>
+</html>
